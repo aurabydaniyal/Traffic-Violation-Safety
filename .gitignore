@@ -1,0 +1,41 @@
+# Ignore all root-level client/demo files except README.md and .gitignore
+launch-studio.bat
+readme-project.md
+startup.md
+sample_traffic_demo.mp4
+
+# Archives & large media / model weights
+*.zip
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.pt
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Node dependencies & build output
+frontend/node_modules/
+frontend/dist/
+*.log
+npm-debug.log*
+
+# Runtime generated evidence & temp files
+*.tmp
+backend/outputs/snapshots/*.jpg
+backend/outputs/violations.json
+backend/outputs/violations.csv
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
